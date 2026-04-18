@@ -1,0 +1,14 @@
+{
+  "name": "tapvault-payout-server",
+  "version": "1.0.0",
+  "description": "TapVault Auto CVT Payout Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@ton/ton": "^13.9.0",
+    "@ton/crypto": "^3.2.0",
+    "firebase": "^10.12.2"
+  }
+}
